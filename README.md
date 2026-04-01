@@ -1,0 +1,2 @@
+# CoreLangchainApp
+Trying out Langchain
